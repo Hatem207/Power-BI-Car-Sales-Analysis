@@ -51,4 +51,5 @@ This dashboard helps sales managers and business stakeholders monitor sales perf
 **Hatem El-Hadary**
 
 - GitHub: https://github.com/Hatem207
-- LinkedIn: *############*
+- LinkedIn: www.linkedin.com/in/hatem-el-hadary
+
